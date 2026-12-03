@@ -24,7 +24,7 @@ $nav-height: 72px;
 // Breakpoints
 $breakpoint-md: 768px;
 
-// Theme tokens — light by default, dark follows the visitor's system setting.
+// Theme tokens: light by default, dark follows the visitor's system setting.
 // The nav's #theme-toggle checkbox flips whichever one the system picked.
 @mixin theme-light {
   color-scheme: light;
