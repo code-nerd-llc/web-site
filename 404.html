@@ -4,8 +4,10 @@ layout: default
 title: "Page not found"
 ---
 
-<section class="hero" style="min-height: 60vh;">
+<section class="hero not-found wrap">
   <h1>404</h1>
-  <p style="color: #999; margin-bottom: 2rem;">Page not found.</p>
-  <a href="{{ '/' | relative_url }}" class="cta-button">Back to home</a>
+  <div class="hero-actions">
+    <p class="hero-tag">Page not found.</p>
+    <a href="{{ '/' | relative_url }}" class="button">Back to home</a>
+  </div>
 </section>

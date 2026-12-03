@@ -1,23 +1,49 @@
-// Colors
-$bg-primary: #0f0f0f;
-$bg-secondary: #171717;
-$bg-card: #1e1e1e;
-$text-primary: #e0e0e0;
-$text-secondary: #999;
-$accent: #4fc3f7;
-$accent-hover: #81d4fa;
-$border: #2a2a2a;
+// Palette
+$paper: #efefea;
+$ink: #0d0d0d;
+$charcoal: #181816;
+$accent: #ff5a1f;
+
+// Fixed tones for the always-dark sections (services, footer)
+$on-dark: #efefea;
+$on-dark-muted: #c9c9c1;
+$rule-on-dark: #3a3a36;
 
 // Typography
-$font-stack: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-$font-mono: "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
-$font-size-base: 1rem;
-$line-height: 1.6;
+$font-display: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+$font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
-// Spacing
-$section-padding: 5rem 1.5rem;
-$max-width: 960px;
-$nav-height: 60px;
+// Layout
+$max-width: 1280px;
+$gutter: 2.5rem;
+$gutter-sm: 1.25rem;
+$section-space: 6rem;
+$section-space-sm: 4rem;
+$nav-height: 72px;
 
 // Breakpoints
 $breakpoint-md: 768px;
+
+// Theme tokens — light by default, dark follows the visitor's system setting
+:root {
+  color-scheme: light dark;
+  --bg: #{$paper};
+  --ink: #{$ink};
+  --body: #2b2b28;
+  --muted: #3d3d39;
+  --band-bg: #{$ink};
+  --band-ink: #{$paper};
+  --services-bg: #{$ink};
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #{$ink};
+    --ink: #{$paper};
+    --body: #c9c9c1;
+    --muted: #b5b5ad;
+    --band-bg: #{$paper};
+    --band-ink: #{$ink};
+    --services-bg: #{$charcoal};
+  }
+}
