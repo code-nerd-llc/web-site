@@ -8,6 +8,13 @@
       <li><a href="{{ '/#about' | relative_url }}">About</a></li>
       <li><a href="{{ '/#services' | relative_url }}">Services</a></li>
       <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
+      <li class="theme-toggle">
+        <input type="checkbox" id="theme-toggle" class="theme-toggle-input">
+        <label for="theme-toggle" class="theme-toggle-label" title="Switch between light and dark theme">
+          {% include icon.html icon="contrast" %}
+          <span class="visually-hidden">Switch between light and dark theme</span>
+        </label>
+      </li>
     </ul>
   </div>
 </nav>
